@@ -261,6 +261,56 @@
         }
         wireOfferCards();
         new MutationObserver(wireOfferCards).observe(host, { childList: true, subtree: true });
+        // Prefill from the Growth Audit (v2). The audit saves the merchant's
+        // details in sessionStorage before opening this page, so nothing
+        // personal travels in the page address. Fills empty fields only, and
+        // does nothing when the visitor did not come from the audit.
+        (function pwAuditPrefill(){
+          let d = null;
+          try { d = JSON.parse(sessionStorage.getItem("__pwPrefill") || "null"); } catch (_) {}
+          if (!d || typeof d !== "object" || d.src !== "audit-v2") return;
+          const done = {};
+          function fire(el){
+            el.dispatchEvent(new Event("input", { bubbles: true }));
+            el.dispatchEvent(new Event("change", { bubbles: true }));
+          }
+          function setText(id, v){
+            const el = document.getElementById(id);
+            if (!el || v == null || v === "" || el.value) return;
+            el.value = String(v); fire(el);
+          }
+          function setSelect(id, v){
+            const el = document.getElementById(id);
+            if (!el || v == null || v === "" || done[id]) return;
+            const has = Array.prototype.some.call(el.options || [], function(o){ return o.value === String(v); });
+            if (!has) return;
+            done[id] = true;
+            if (el.value !== String(v)) { el.value = String(v); fire(el); }
+          }
+          function revBucket(n){
+            n = Number(n) || 0;
+            if (!n) return "";
+            return n < 25000 ? "20000" : n < 75000 ? "50000" : n < 150000 ? "100000" : n < 400000 ? "250000" : n < 750000 ? "500000" : n < 1500000 ? "1000000" : "2000000";
+          }
+          function run(){
+            setText("fNm", d.fn); setText("lNm", d.ln); setText("em", d.em); setText("ph", d.ph); setText("bNm", d.biz);
+            setSelect("p1Rsel", revBucket(d.rev));
+            setSelect("p1U", d.use);
+            // The page's own state is what gets sent with the application, so
+            // carry the audit's revenue and purpose into it as well.
+            try {
+              const S = window.__PW_STATE;
+              if (S && !done.__state) {
+                done.__state = true;
+                if (Number(d.rev) > 0) S.rev = Number(d.rev);
+                if (d.use && document.querySelector('#p1U option[value="' + String(d.use).replace(/[^a-z_]/g, "") + '"]')) S.use = String(d.use);
+              }
+            } catch (_) {}
+          }
+          run();
+          const iv = setInterval(run, 250);
+          setTimeout(function(){ clearInterval(iv); }, 8000);
+        })();
 
       } catch (err) {
         console.error("[" + scope + "] failed to render:", err);
