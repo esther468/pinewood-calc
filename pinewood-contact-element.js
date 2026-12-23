@@ -9,6 +9,7 @@
     async connectedCallback() {
       if (this.__loaded) return;
       this.__loaded = true;
+      this.replaceChildren(); // clear the seoMarkup text before drawing the design
       const host = this;
       host.style.setProperty("--custom-element-height", "0px", "important");
       try {

@@ -17,6 +17,7 @@
     async connectedCallback() {
       if (this.__loaded) return;
       this.__loaded = true;
+      this.replaceChildren(); // clear the seoMarkup text before drawing the design
       const host = this;
       // Neutralise Wix's --custom-element-height: Wix bakes a CSS height into a
       // wrapper ancestor that can be as large as 16,777,215px (2^24-1), which

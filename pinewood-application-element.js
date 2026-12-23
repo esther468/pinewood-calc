@@ -16,6 +16,7 @@
     async connectedCallback() {
       if (this.__loaded) return;
       this.__loaded = true;
+      this.replaceChildren(); // clear the seoMarkup text before drawing the design
       const host = this;
       // Wix custom element widget bakes a min-height that can be huge.
       // Reset it so the element sizes naturally from its own content.

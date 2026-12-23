@@ -1,0 +1,41 @@
+<p><a href="/journal">Back to the Journal</a></p>
+<p>Loans 101</p>
+<h1>How Much Can You Actually Borrow? <em>The Math Lenders Don't Want You to Run</em></h1>
+<p>Every lender has a formula. Most won't share it. Here's the math behind how working-capital lenders actually size offers - and how to estimate your number before you ever fill out an application.</p>
+<p><b>5 min read</b> The Pinewood Journal</p>
+<p>"How much can I get?" is the first question every borrower asks. It's also the question lenders deliberately make hardest to answer in advance. The reason isn't conspiracy - it's that the formula has multiple inputs, all of them about your specific business, and no two lenders weight them identically. But the framework is consistent. Once you know it, you can estimate your own number within about 15% before you submit a single document.</p>
+<h2>The headline rule of thumb</h2>
+<p>For working-capital products (non-collateralized, repaid from operating cash flow), lenders typically size offers at <strong>10% to 25% of annual gross revenue</strong>, with the median around 15%.</p>
+<p>So a business doing $1.2M a year is generally looking at offers between $120K and $300K, with $180K being the median expectation.</p>
+<p>10–15%</p>
+<p>Conservative offer range, % of annual revenue</p>
+<p>15–20%</p>
+<p>Standard offer range</p>
+<p>20–25%</p>
+<p>Aggressive - strong file required</p>
+<h2>The four inputs that move your number</h2>
+<p>The percentage band you fall into is determined by four variables, in roughly this order of importance:</p>
+<ol><li><strong>Average monthly bank deposits over 4 months.</strong> The single biggest input. Lenders re-derive your annualized revenue from your bank statements, not from your tax returns. If your last 4 months annualize to $1.5M but your last full year was $900K, your offer is sized off the more recent trajectory.</li><li><strong>Average daily balance.</strong> A business with a $30K average daily balance gets sized higher than a business with the same revenue but a $3K average balance. Buffer = capacity to absorb debits = better offer.</li><li><strong>Number of deposits per month.</strong> A restaurant doing 200 deposits a month looks safer than a B2B services firm doing 4 large invoice deposits, even at identical revenue. More deposits = less concentration risk = better offer.</li><li><strong>Time in business.</strong> 12–24 months is the threshold for the better products. 36+ months unlocks the best rates and longest terms. Under 6 months puts you in starter-product territory at much smaller sizes.</li></ol>
+<h2>A worked example</h2>
+<p>Two businesses, both doing $1.2M annually:</p>
+<h3>Business A</h3>
+<ul><li>$100K average monthly deposits, trending flat</li><li>$12K average daily balance</li><li>~150 deposits per month (retail)</li><li>5 years in business</li><li>No NSFs, no active UCCs</li></ul>
+<p>Expected offer: $200K–$240K (16–20% of revenue). Strong file, multiple offer flavors available.</p>
+<h3>Business B</h3>
+<ul><li>$100K average monthly deposits, two recent months under $80K</li><li>$3K average daily balance</li><li>~8 deposits per month (B2B services)</li><li>14 months in business</li><li>2 NSFs in the last 90 days, one active UCC</li></ul>
+<p>Expected offer: $80K–$110K (7–9% of revenue), or possibly a decline pending fixes.</p>
+<p>Same headline revenue. Very different offers. The difference is the four inputs.</p>
+<h2>The honest formula</h2>
+<p>If you want a single back-of-the-envelope number, this is roughly what most working-capital underwriters do in their head before pulling out a spreadsheet:</p>
+<p>Rough estimate Take your last 4 months of bank deposits. Average them. Multiply by 1.5. That's your likely offer ceiling. If you have low daily balance, recent NSFs, or active UCCs, multiply by 0.7 instead.</p>
+<p>It's not exact. But on the deals we underwrite, this back-of-envelope estimate is within 15% of the actual approved amount about 80% of the time.</p>
+<h2>What can lift your number</h2>
+<ul><li><strong>Adding 60 days to your file.</strong> An extra two months of clean statements often nudges the offer up a band.</li><li><strong>Closing out an existing advance.</strong> Frees up the UCC slot and lowers concentration risk.</li><li><strong>Real estate or AR collateral.</strong> Opens up secured products that price 30–50% lower than unsecured working capital.</li><li><strong>A larger buffer in your operating account.</strong> Even $20K parked for 90 days noticeably lifts the daily-balance calculation.</li></ul>
+<p>None of these are tricks. They're real changes in risk profile. Lenders reward them because they actually matter.</p>
+<p>TL;DR</p>
+<p>Working-capital offers are typically 10–25% of annual revenue. The specific number depends on bank deposits, daily balance, deposit count, and time in business - in that order. Average your last 4 months of deposits, multiply by 1.5, and you're within 15% of your real ceiling.</p>
+<h3>Stop reading. <em>Start funding.</em></h3>
+<p>Most operators learn faster on a fifteen-minute call than from any blog post. Tell us what you're trying to fund - we'll size something real.</p>
+<p><a href="/new-app">Apply now</a> <a href="/contact">Contact the desk</a></p>
+<p>Keep reading</p>
+<p><a href="/50k-mistake-first-time-borrowers">Operator's Playbook The $50,000 Mistake First-Time Borrowers Make Every Single Day</a> <a href="/business-loan-denied-fixes">Operator's Playbook Why Your Business Loan Got Denied (And 5 Fixes You Can Do This Weekend)</a></p>

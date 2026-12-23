@@ -1,0 +1,36 @@
+<p><a href="/journal">Back to the Journal</a></p>
+<p>Operator's Playbook</p>
+<h1>Why Your Business Loan Got Denied <em>(And 5 Fixes You Can Do This Weekend)</em></h1>
+<p>A denial letter looks final. It almost never is. Here are the five most common reasons business loans get declined - and the surprisingly simple fixes you can complete before Monday.</p>
+<p><b>7 min read</b> The Pinewood Journal</p>
+<p>The denial letter is the most misleading document in small business finance. It reads like a verdict. In practice, it's a snapshot of your file at a single moment, looked at by a single underwriter, against a single rate sheet. Change any of those variables and the answer changes too.</p>
+<p>In our experience, between 35 and 50 percent of operators who get a "no" from us could have gotten a "yes" by fixing one thing on this list and reapplying within 30 days.</p>
+<h2>The five reasons your loan got denied</h2>
+<h3>01 / Too many NSFs in the last 90 days</h3>
+<p>NSF stands for non-sufficient funds - a bounced payment. Every overdraft fee on your bank statement is a yellow flag, and three or more in 90 days is the most common single reason underwriters decline. It signals fragility. Lenders read it as: "this account couldn't carry the debits we'd be adding."</p>
+<p><strong>Weekend fix:</strong> Set up overdraft protection on your operating account. Set every recurring payment to auto-debit two business days before its actual due date. Wait 60 days. Reapply. Your statements will be clean.</p>
+<h3>02 / Average daily balance too low</h3>
+<p>Underwriters don't just look at how much revenue flows through your account. They look at what stays. An average daily balance of $2,500 on $80K monthly revenue tells them you're running paycheck-to-paycheck - which makes you a worse credit risk regardless of your top line.</p>
+<p><strong>Weekend fix:</strong> If you have personal capital or another account, deposit a buffer into the operating account and leave it untouched for 60–90 days. Average daily balance is calculated on the entire window, so a $20K buffer for 90 days lifts the metric meaningfully.</p>
+<h3>03 / Recent ownership change or DBA filing</h3>
+<p>Anything that resets your business's "time in business" clock is a denial trigger. Underwriters score time-in-business heavily - most products require 6+ months, the better ones require 12–24. If you re-incorporated, changed your DBA, or restructured ownership in the last six months, the system reads you as a new business even if you've been operating for a decade.</p>
+<p><strong>Weekend fix:</strong> Pull your old EIN documents. Most lenders will accept evidence of operational continuity (same address, same bank account number, same domain) to extend the effective time-in-business. Submit it proactively on reapplication.</p>
+<h3>04 / UCC stacking</h3>
+<p>A UCC-1 is a public filing a lender places when they fund you. If your business has three or more active UCCs from prior advances, most lenders will decline regardless of how good your other numbers are. "Stacking" - having multiple advances out at once - is the single biggest predictor of default in our data.</p>
+<p><strong>Weekend fix:</strong> Pay off the smallest outstanding advance early. Many lenders will file a UCC release within 5 business days of payoff. Once cleared, your file looks materially different. Pinewood doesn't penalize early payoff, so this also reduces your total cost.</p>
+<h3>05 / Industry mismatch</h3>
+<p>Every lender has an industry redline list - sectors they simply won't fund regardless of the financials. Cannabis, adult, firearms, multi-level marketing, and a rotating cast of others are common. If you're in a borderline category (auto repair, used cars, ATMs, certain trucking), one lender's "no" can be another's "yes."</p>
+<p><strong>Weekend fix:</strong> Don't reapply with the same lender. Ask your broker - or the underwriter who declined you - which lenders actively fund your specific NAICS code. The redline lists are different at every shop.</p>
+<h2>When to reapply</h2>
+<p>The reapplication window matters. Reapply too soon and you'll be auto-declined for "recent inquiry activity." Wait too long and the underlying problem may have repeated.</p>
+<ul><li><strong>NSF or balance fix:</strong> Wait 60–90 days. You need clean statements showing the new behavior.</li><li><strong>Time-in-business documentation:</strong> Reapply immediately at a different lender with the documentation attached.</li><li><strong>UCC payoff:</strong> Wait until the release is filed and visible in public records (usually 1–2 weeks).</li><li><strong>Industry mismatch:</strong> Reapply immediately at a lender who funds your sector.</li></ul>
+<h2>What lenders actually want to see</h2>
+<p>On reapplication, you're not just submitting an application - you're telling a story. The story is: "Here's what was wrong, here's what I fixed, here's the documentation." Most underwriters will look much harder at a returning applicant with a clear improvement narrative than at a cold applicant with the same numbers.</p>
+<blockquote>A denial is data, not a verdict. The lenders who fund you in 2026 will be the ones you reapply to in 2026.</blockquote>
+<p>TL;DR</p>
+<p>Most denials are fixable in 30–90 days. The big five: NSFs, low daily balance, recent ownership changes, stacked UCCs, industry mismatch. Diagnose which one applied to your file, fix it, and reapply with a clear narrative.</p>
+<h3>Stop reading. <em>Start funding.</em></h3>
+<p>Most operators learn faster on a fifteen-minute call than from any blog post. Tell us what you're trying to fund - we'll size something real.</p>
+<p><a href="/new-app">Apply now</a> <a href="/contact">Contact the desk</a></p>
+<p>Keep reading</p>
+<p><a href="/50k-mistake-first-time-borrowers">Operator's Playbook The $50,000 Mistake First-Time Borrowers Make Every Single Day</a> <a href="/how-much-can-you-borrow">Loans 101 How Much Can You Actually Borrow? The Math Lenders Don't Want You to Run</a></p>

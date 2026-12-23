@@ -1,0 +1,36 @@
+<p><a href="/journal">Back to the Journal</a></p>
+<p>Compare</p>
+<h1>Cash Flow Beats Credit Score: <em>Why Banks Get Lending Wrong</em></h1>
+<p>A 720 FICO with broken cash flow loses to a 580 FICO with strong deposits at any honest lender. Here's why banks haven't caught up - and what cash-flow underwriting actually looks like.</p>
+<p><b>6 min read</b> The Pinewood Journal</p>
+<p>Banks underwrite on credit score the same way they have since 1989. FICO was a useful proxy when bank statements were a stack of paper and underwriters needed a single number. In 2026, it's a relic. And it's the main reason perfectly fundable small businesses get rejected every week.</p>
+<h2>What FICO actually measures</h2>
+<p>FICO is a model trained on consumer credit data - credit cards, mortgages, auto loans. It predicts whether an individual will pay a personal debt. It was never designed to predict whether a business can carry working capital. Yet most banks use the personal FICO of the owner as the primary signal on a business loan application.</p>
+<p>The result: a contractor who's run a profitable $2M-revenue business for ten years can get declined for a $150K line of credit because his personal FICO took a hit during a divorce in 2022. The business is healthy. The proxy isn't.</p>
+<blockquote>FICO predicts whether you paid your last Visa bill. It does not predict whether your business can carry $7,000 in monthly debits.</blockquote>
+<h2>What cash-flow underwriting actually looks like</h2>
+<p>"Cash-flow underwriting" gets thrown around as marketing, but the core methodology is specific. A cash-flow underwriter reads the last 4 to 12 months of business bank statements and asks four questions:</p>
+<ol><li><strong>What is the real run-rate?</strong> Not the tax-return number - the trailing-3-month annualized number, adjusted for seasonality.</li><li><strong>How variable are the deposits?</strong> A business with steady weekly deposits is dramatically safer than a business with two big quarterly deposits at the same annual total.</li><li><strong>What is the average daily balance trend?</strong> Is the buffer growing, flat, or shrinking month over month?</li><li><strong>Can the account absorb the new debit schedule we'd be adding?</strong> The simplest test: simulate the proposed payment against the historical low-balance days.</li></ol>
+<p>Notice what's not on the list: FICO score, owner's debt-to-income ratio, time at current address, number of open credit accounts. Those are consumer credit signals. They have almost zero predictive power for business loan performance once you have bank statement data.</p>
+<h2>The four metrics that beat FICO</h2>
+<h3>01 / Average daily balance</h3>
+<p>The single most predictive metric in cash-flow underwriting. A business with a $25K average daily balance and 700 FICO is a far better risk than the same business with a $2K balance and 800 FICO. Buffer is everything.</p>
+<h3>02 / Deposit frequency</h3>
+<p>120 deposits per month tells us you have many small customers and very little concentration risk. 4 deposits per month tells us you have a handful of big customers and if any one of them slows their payments, you're in trouble.</p>
+<h3>03 / Negative balance days</h3>
+<p>Total number of days in the last 90 that the account closed below $0 or below a minimum threshold. Each one is a yellow flag. Three or more is usually a red flag.</p>
+<h3>04 / Trailing-3-month deposit trend</h3>
+<p>Recency matters more than aggregate. A business that did $80K in October, $90K in November, and $110K in December is dramatically more fundable than the same business doing $110K, $90K, $80K - even though the annualized totals are identical.</p>
+<h2>When credit score still matters</h2>
+<p>It hasn't disappeared. Personal FICO still drives:</p>
+<ul><li><strong>Rate, not approval.</strong> A 750 FICO might shave 1–2 points off your factor rate at the margin.</li><li><strong>SBA loans and traditional bank products.</strong> If you're going the bank route, FICO is still gospel. There's no shortcut.</li><li><strong>Personal guarantees.</strong> Many products require a personal guarantee, and the personal credit shows up in due diligence.</li><li><strong>Below-600 territory.</strong> Sub-600 FICO is generally a hard floor at most working-capital lenders because it correlates with broader financial distress.</li></ul>
+<h2>The takeaway for operators</h2>
+<p>If your business is running well - clean deposits, growing balance, low NSFs - but your personal credit is mediocre, you have more options than your bank is telling you. The cash-flow lenders exist because banks left a massive gap in the market for businesses that look fundable in the bank statements but not on the FICO report.</p>
+<p>Run the math on your own file before you accept that you can't borrow. Most of the time, you can.</p>
+<p>TL;DR</p>
+<p>FICO is a consumer credit proxy that banks misapply to business lending. Cash-flow underwriters look at bank statements directly and care about daily balance, deposit frequency, NSF days, and recent trajectory. Strong cash flow + bad credit funds. Bad cash flow + great credit usually doesn't.</p>
+<h3>Stop reading. <em>Start funding.</em></h3>
+<p>Most operators learn faster on a fifteen-minute call than from any blog post. Tell us what you're trying to fund - we'll size something real.</p>
+<p><a href="/new-app">Apply now</a> <a href="/contact">Contact the desk</a></p>
+<p>Keep reading</p>
+<p><a href="/50k-mistake-first-time-borrowers">Operator's Playbook The $50,000 Mistake First-Time Borrowers Make Every Single Day</a> <a href="/business-loan-denied-fixes">Operator's Playbook Why Your Business Loan Got Denied (And 5 Fixes You Can Do This Weekend)</a></p>
