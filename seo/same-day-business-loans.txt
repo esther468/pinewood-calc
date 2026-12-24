@@ -1,0 +1,43 @@
+<p><a href="/journal">Back to the Journal</a></p>
+<p>Compare</p>
+<h1>Same-Day Business Loans: <em>What's Actually Available in 2026</em></h1>
+<p>Five real products that can put capital in your account within 24 hours. The honest trade-offs of each - and the red flags that mean you're about to overpay.</p>
+<p><b>8 min read</b> The Pinewood Journal</p>
+<p>"Same-day funding" has become one of the most-searched phrases in small business finance, and one of the most over-promised. Roughly 80% of the lenders advertising it deliver in 2–5 business days. The 20% that genuinely deliver same-day are doing it through five specific product types, each with different costs, terms, and trade-offs. Here's the honest map.</p>
+<h2>What "same day" actually means</h2>
+<p>"Same day" in lender marketing usually means one of three things:</p>
+<ul><li><strong>Same-day approval, next-day wire.</strong> The most common version. You get a decision today; the money lands tomorrow morning.</li><li><strong>Same-day funding for an existing line.</strong> If you already have a credit line approved, a draw can hit in hours.</li><li><strong>Genuine same-day fund of a new approval.</strong> Rare. Possible. Usually requires you to be fully documented by 10am Pacific.</li></ul>
+<p>Before you sign anything, ask the lender directly: "If I e-sign today at 2pm, when does the money hit my account - to the hour?" The answer separates the marketing from the reality.</p>
+<h2>The five same-day products</h2>
+<h3>01 / Merchant Cash Advance (MCA)</h3>
+<p>The original same-day product. A lender buys a portion of your future credit card receivables at a discount. You receive a lump sum today; they collect a daily or weekly percentage of your card sales until they've recouped the agreed payback amount.</p>
+<p><strong>Best for:</strong> Card-heavy businesses (retail, restaurants, e-commerce) needing $10K–$250K fast.</p>
+<p><strong>Trade-off:</strong> Highest cost of the five. Factor rates of 1.20×–1.45× are common, which is effective APRs of 60–200%+. Daily holdbacks pressure cash flow.</p>
+<h3>02 / Working Capital Advance</h3>
+<p>The MCA's slightly tamer cousin. Same lump-sum structure, but repayment is fixed dollars on a fixed schedule (not a % of cards). Underwritten on bank statements rather than card volume, which opens it to non-card businesses.</p>
+<p><strong>Best for:</strong> Service businesses, B2B, contractors needing $25K–$500K within 24–48 hours.</p>
+<p><strong>Trade-off:</strong> Factor rates of 1.14×–1.32×. Fixed debits mean predictable cash flow but no relief in slow periods unless you negotiate a restructure (which is why we offer no-fee restructures on our products).</p>
+<h3>03 / Revenue-Based Financing (RBF)</h3>
+<p>The hybrid: lump sum upfront, repayment as a percentage of monthly revenue. If revenue spikes, you pay more; if it dips, you pay less. The term floats with your business.</p>
+<p><strong>Best for:</strong> Seasonal businesses, growth-stage companies with volatile months.</p>
+<p><strong>Trade-off:</strong> Usually 1.25×–1.50× total payback. The flexibility is real but expensive.</p>
+<h3>04 / Invoice Factoring (Next-Day)</h3>
+<p>Not technically a loan. You sell your outstanding invoices to a factor at a discount; they advance you 70–90% today and collect from your customers directly. You get the remaining 10–30% (minus the factor's fee) when the invoice pays.</p>
+<p><strong>Best for:</strong> B2B businesses with 30–60 day payment terms and reliable customers.</p>
+<p><strong>Trade-off:</strong> Fee per invoice (1–4% typical), and your customers now know you're factoring. Some customers don't love that.</p>
+<h3>05 / Working Capital from a Direct Lender (Pinewood-style)</h3>
+<p>What we do. Fixed-cost working capital sized to your actual cash flow, underwritten by a human, with restructure flexibility built in. Funds typically wire within 24 hours of e-signing.</p>
+<p><strong>Best for:</strong> Operators who want speed without giving up the protections of a transparent fixed-cost structure.</p>
+<p><strong>Trade-off:</strong> Underwriting is faster than a bank but slower than an MCA's pure-algorithm decision (most decisions in a few hours vs. minutes). You trade a little speed for materially better economics and human review.</p>
+<h2>Five red flags that mean you're about to overpay</h2>
+<ol><li><strong>"As low as" rates on the marketing page.</strong> Always followed by a much higher actual quote. The "as low as" rate is the rate offered to the cleanest 5% of files.</li><li><strong>An origination fee plus the factor.</strong> Double-charging. The factor rate already includes the lender's profit; an additional 3–5% origination is pure padding.</li><li><strong>No prepayment language in the offer.</strong> Means the lender intends to keep the full factor whether you pay early or not. Honest fixed-cost products charge the same regardless, but at least put it in writing.</li><li><strong>Holdbacks above 18% of daily revenue.</strong> Anything above that pushes your business into a cash-flow corner that's hard to escape.</li><li><strong>Pressure to sign within 24 hours.</strong> Real same-day funders give you a few days to compare. Pressure tactics signal a product that won't survive comparison.</li></ol>
+<h2>When same-day isn't worth it</h2>
+<p>Sometimes the real answer is to wait 5–10 business days for better terms. Same-day pricing typically costs 1.5–3× what a 7-day-funding product costs. If your need is acute (covering payroll Friday, taking a 20% supplier discount for paying in 48 hours, locking in inventory before a holiday spike), the speed is worth it. If you're funding a multi-month initiative, the patience is.</p>
+<p>The math is simple: calculate what the extra cost of same-day buys you. If the speed pays for itself within the term of the loan, take it. If it doesn't, wait.</p>
+<p>TL;DR</p>
+<p>Five real same-day products exist. Their costs vary by 2–3× for the same borrower. Match the product to the urgency, watch for the five red flags, and don't let the pressure of a "same day" promise lock you into a 1.40× factor when a 1.18× was waiting two days away.</p>
+<h3>Stop reading. <em>Start funding.</em></h3>
+<p>Most operators learn faster on a fifteen-minute call than from any blog post. Tell us what you're trying to fund - we'll size something real.</p>
+<p><a href="/new-app">Apply now</a> <a href="/contact">Contact the desk</a></p>
+<p>Keep reading</p>
+<p><a href="/50k-mistake-first-time-borrowers">Operator's Playbook The $50,000 Mistake First-Time Borrowers Make Every Single Day</a> <a href="/business-loan-denied-fixes">Operator's Playbook Why Your Business Loan Got Denied (And 5 Fixes You Can Do This Weekend)</a></p>
