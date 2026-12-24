@@ -9,23 +9,24 @@
   // We match the trailing filename so it works whether prefixed with
   // "articles/" or "../articles/" or none at all.
   const ARTICLE_HREFS = [
-    { rx: /(?:^|\/)50k-mistake-first-time-borrowers\.html$/i,  to: "/new-article-01" },
-    { rx: /(?:^|\/)why-business-loan-denied\.html$/i,          to: "/new-article-02" },
-    { rx: /(?:^|\/)how-much-can-you-borrow\.html$/i,           to: "/new-article-03" },
-    { rx: /(?:^|\/)cash-flow-vs-credit-score\.html$/i,         to: "/new-article-04" },
-    { rx: /(?:^|\/)same-day-business-loans-2026\.html$/i,      to: "/new-article-05" },
-    { rx: /(?:^|\/)how-business-loans-work\.html$/i,           to: "/new-article-06" }
+    { rx: /(?:^|\/)50k-mistake-first-time-borrowers\.html$/i,  to: "/50k-mistake-first-time-borrowers" },
+    { rx: /(?:^|\/)why-business-loan-denied\.html$/i,          to: "/business-loan-denied-fixes" },
+    { rx: /(?:^|\/)how-much-can-you-borrow\.html$/i,           to: "/how-much-can-you-borrow" },
+    { rx: /(?:^|\/)cash-flow-vs-credit-score\.html$/i,         to: "/cash-flow-vs-credit-score" },
+    { rx: /(?:^|\/)same-day-business-loans-2026\.html$/i,      to: "/same-day-business-loans" },
+    { rx: /(?:^|\/)how-business-loans-work\.html$/i,           to: "/how-business-loans-work" }
   ];
   const STATIC_HREFS = [
-    { rx: /(?:^|\/)Blog\.html$/i,                                                   to: "/new-blog" },
+    { rx: /(?:^|\/)Blog\.html$/i,                                                   to: "/journal" },
     { rx: /^https?:\/\/www\.pinewoodbusinesscapital\.com\/apply-now-1\/?$/i,    to: "/new-app" },
-    { rx: /^https?:\/\/www\.pinewoodbusinesscapital\.com\/contact-us\/?$/i,    to: "/new-contact" }
+    { rx: /^https?:\/\/www\.pinewoodbusinesscapital\.com\/contact-us\/?$/i,    to: "/contact" }
   ];
 
   class _PinewoodPage extends HTMLElement {
     async connectedCallback() {
       if (this.__loaded) return;
       this.__loaded = true;
+      this.replaceChildren(); // clear the seoMarkup text before drawing the design
       const host = this;
       host.style.setProperty("--custom-element-height", "0px", "important");
       try {
