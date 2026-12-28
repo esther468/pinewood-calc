@@ -227,6 +227,86 @@
           // Lock so the bundle cannot reassign it later
           try { (function(){ var __hfLocked = window.hF; Object.defineProperty(window, "hF", { get: function(){ return __hfLocked; }, set: function(){}, configurable: true }); })(); } catch(_){}
         }, 50);
+        // ---- Upload tap feedback (2026-12-28). Tapping an upload row gave no sign of life
+        // until the phone's file picker appeared, and if the picker never opened (some in-app
+        // browsers) the visitor was stuck on the last step with no way forward.
+        //  1. The row answers the tap right away ("Opening your files…").
+        //  2. If the visitor is back on the page with no file, the row says so and invites
+        //     another tap. Closing the picker on purpose (cancel) is not counted.
+        //  3. After 2 such misses on the bank statement row, a small quiet link appears under
+        //     Submit that sends the application without statements. It is the fallback only:
+        //     it never shows before 2 misses and hides again once a statement is attached.
+        //     The Missing Info follow-up then asks for the statements.
+        try {
+          const upCss = document.createElement("style");
+          upCss.textContent = ".up .pw-up-note{font-size:.8em;line-height:1.4;color:var(--mute);margin-top:4px}"
+            + ".up .pw-up-note:empty{display:none}"
+            + ".up.pw-up-busy{border-style:solid;border-color:var(--accent)}"
+            + "#pwUpLater{display:none;align-self:center;background:none;border:0;padding:6px 8px;margin:-4px 0 0;font:inherit;font-size:.78em;font-weight:400;color:var(--mute);text-decoration:underline;cursor:pointer}";
+          host.appendChild(upCss);
+          let upMisses = 0, upLaterUsed = false;
+          const upCount = function(n){ const S = window.__PW_STATE; const v = S && S.files && S.files[n]; return Array.isArray(v) ? v.length : (v ? 1 : 0); };
+          const upNote = function(row){
+            let el = row.querySelector(".pw-up-note");
+            if (!el) { el = document.createElement("div"); el.className = "pw-up-note"; el.setAttribute("aria-live", "polite"); row.appendChild(el); }
+            return el;
+          };
+          const upLater = function(show){
+            let b = document.getElementById("pwUpLater");
+            if (!b) {
+              const sub = document.getElementById("subBtn");
+              if (!sub || !sub.parentNode) return;
+              b = document.createElement("button");
+              b.type = "button"; b.id = "pwUpLater"; b.textContent = "Send statements later";
+              b.addEventListener("click", function(){
+                if (upLaterUsed) return;
+                upLaterUsed = true; b.disabled = true;
+                if (typeof window.goP === "function") window.goP(9);
+              });
+              sub.parentNode.insertBefore(b, sub.nextSibling);
+            }
+            b.style.display = (show && !upLaterUsed) ? "block" : "none";
+          };
+          [1, 2].forEach(function(n){
+            const row = document.getElementById("u" + n), inp = document.getElementById("f" + n);
+            if (!row || !inp || row.__pwTapWired) return;
+            row.__pwTapWired = true;
+            let timer = null, before = 0, pending = false, tapAt = 0;
+            const settle = function(){
+              if (!pending) return;
+              // Still away from the page: the picker is most likely open. Check again on return.
+              if (document.hidden || (typeof document.hasFocus === "function" && !document.hasFocus())) return;
+              pending = false; row.classList.remove("pw-up-busy");
+              if (upCount(n) > before) { upNote(row).textContent = ""; return; }
+              upNote(row).textContent = "Nothing opened? Tap here again.";
+              if (n === 1) { upMisses++; if (upMisses >= 2 && upCount(1) === 0) upLater(true); }
+            };
+            const back = function(){ if (pending) { clearTimeout(timer); timer = setTimeout(settle, 1500); } };
+            window.addEventListener("focus", back);
+            document.addEventListener("visibilitychange", function(){ if (!document.hidden) back(); });
+            // Any tap on the row reaches the input as a click.
+            inp.addEventListener("click", function(){
+              before = upCount(n); pending = true; tapAt = Date.now();
+              row.classList.add("pw-up-busy");
+              upNote(row).textContent = "Opening your files\u2026";
+              clearTimeout(timer); timer = setTimeout(settle, 4000);
+            });
+            inp.addEventListener("change", function(){
+              clearTimeout(timer); pending = false; row.classList.remove("pw-up-busy");
+              upNote(row).textContent = "";
+              if (n === 1) setTimeout(function(){ if (upCount(1) > 0) upLater(false); }, 300);
+            });
+            // A cancel well after the tap means the picker opened and the visitor closed it:
+            // it works, so not a miss. A cancel right after the tap means the browser refused
+            // to open a picker at all (nobody closes one that fast), so that is a miss.
+            inp.addEventListener("cancel", function(){
+              if (Date.now() - tapAt < 1000) { clearTimeout(timer); timer = setTimeout(settle, 600); return; }
+              clearTimeout(timer); pending = false; row.classList.remove("pw-up-busy");
+              upNote(row).textContent = "";
+            });
+          });
+        } catch (e) { console.error("[pinewood-calculator-v2] upload tap feedback failed:", e); }
+
         // Application: make uploads optional. Override validateP8 to skip file check.
         if (SOURCE_LABEL === "Application") {
           const checkValidateP8 = setInterval(function(){
