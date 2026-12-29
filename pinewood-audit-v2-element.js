@@ -382,9 +382,9 @@
       }
 
       function renderSplit(){
-        return progress(1, "Question 1")
+        return progress(1, "Free Pinewood Growth Audit \u00b7 Question 1")
           + '<div class="a2-head"><h1>Is this money to <em>grow</em>, or to <em>cover</em> a cost?</h1>'
-          + '<p class="a2-sub">A few quick questions, about 90 seconds, no documents.</p></div>'
+          + '<p class="a2-sub">Free. A few quick questions, about 90 seconds, no documents.</p></div>'
           + '<button type="button" class="a2-big" data-track="grow"><b>Grow</b><span>Something new that makes you more money. Equipment, inventory, a contract, a location, a hire.</span></button>'
           + '<button type="button" class="a2-big" data-track="cover"><b>Cover</b><span>A cost that is coming up. Payroll, a slow-paying customer, taxes, a slow season, a repair.</span></button>'
           + '<p class="a2-sub">If it is both, pick the one that matters most right now.</p>'
