@@ -277,7 +277,7 @@
 
       const state = {
         step: "split", track: "", option: "", qid: "", answers: {},
-        contact: { name: "", business: "", email: "", phone: "" },
+        contact: { name: "", business: "", email: "", phone: "", sms: false },
         sent: false, sending: false, error: "", booked: false
       };
       const root = document.createElement("div");
@@ -431,6 +431,8 @@
           + '<div class="a2-f"><label for="a2-business">Business name</label><input id="a2-business" type="text" data-contact="business" autocomplete="organization" value="' + esc(c.business) + '"></div>'
           + '<div class="a2-f"><label for="a2-email">Work email</label><input id="a2-email" type="email" data-contact="email" autocomplete="email" value="' + esc(c.email) + '"></div>'
           + '<div class="a2-f"><label for="a2-phone">Mobile phone</label><input id="a2-phone" type="tel" data-contact="phone" autocomplete="tel" value="' + esc(c.phone) + '"></div>'
+          /* optional SMS consent, same wording as the other Pinewood forms */
+          + '<label for="a2-sms" style="display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;font-size:12.5px;line-height:1.5;font-weight:400;letter-spacing:0;text-transform:none;text-align:left;cursor:pointer;color:inherit"><input id="a2-sms" name="sms_consent" type="checkbox" data-sms="1"' + (c.sms ? " checked" : "") + ' style="flex:0 0 18px;width:18px;height:18px;min-width:18px;margin:1px 0 0;padding:0;accent-color:#1F3A2E;cursor:pointer"><span style="min-width:0;font:inherit;color:inherit">I agree to receive informational SMS messages from Pinewood Business Capital about consultation follow-ups and scheduling. Message and data rates may apply. Message frequency varies. Reply STOP to unsubscribe or HELP for help. Privacy Policy: <a href="https://www.pinewoodbusinesscapital.com/privacy-policy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;overflow-wrap:anywhere">https://www.pinewoodbusinesscapital.com/privacy-policy</a> | Terms: <a href="https://www.pinewoodbusinesscapital.com/terms-and-conditions" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;overflow-wrap:anywhere">https://www.pinewoodbusinesscapital.com/terms-and-conditions</a></span></label>'
           + "</div>" + errorBlock()
           + '<button type="button" class="a2-btn" data-act="send"' + (state.sending ? " disabled" : "") + ">" + (state.sending ? "One moment..." : "Show my plan") + "</button>"
           + '<p class="a2-fine">Your plan opens next. One advisor from Pinewood follows up.</p>'
@@ -564,7 +566,7 @@
       function teamBody(full){
         const c = state.contact, p = plan(), a = state.answers;
         let h = "<h2>" + (full ? "Growth Audit — FULL SUBMISSION" : "New Get-Started lead") + " (audit v2)</h2>"
-          + "<p><b>Name:</b> " + esc(c.name) + "<br><b>Business:</b> " + esc(c.business || "(not given)") + "<br><b>Email:</b> " + esc(c.email) + "<br><b>Phone:</b> " + esc(c.phone)
+          + "<p><b>Name:</b> " + esc(c.name) + "<br><b>Business:</b> " + esc(c.business || "(not given)") + "<br><b>Email:</b> " + esc(c.email) + "<br><b>Phone:</b> " + esc(c.phone) + "<br><b>SMS consent:</b> " + (c.sms ? "Yes" : "No")
           + "<br><b>Monthly revenue:</b> " + money(revenue()) + (a.deposits && !a.deposits.exact ? " (from range: " + esc(a.deposits.label) + ")" : "") + "</p>"
           + "<p><b>Growth audit scenario:</b> " + esc((state.track === "grow" ? "Grow" : "Cover") + ": " + p.label) + "</p>"
           + "<p><b>Pre-screen:</b> deposits: " + esc(a.deposits.v) + " | positions: " + esc(a.positions.v) + " | defaults: " + esc(a.defaults.v) + " | tier: " + esc(tier()) + "</p>";
@@ -601,7 +603,7 @@
             prescreen_tier: tier(), meta_lead: metaLead(),
             fields: { prescreen_deposits: a.deposits.v, prescreen_positions: a.positions.v, prescreen_weekly_pull: "", prescreen_defaults: a.defaults.v, prescreen_tier: tier(),
               audit_track: state.track, audit_option: scenario, audit_amount: Math.round(p.amount || 0), audit_headline: p.headline.v, audit_ceiling: Math.round(p.ceiling || 0), audit_verdict: p.verdict.kind, audit_structure: p.fit },
-            first_name: parts[0] || "", last_name: parts.slice(1).join(" "), email: c.email.trim(), phone: c.phone.trim(), company: c.business.trim(),
+            first_name: parts[0] || "", last_name: parts.slice(1).join(" "), email: c.email.trim(), phone: c.phone.trim(), sms_consent: c.sms ? "Yes" : "No", company: c.business.trim(),
             scenario: scenario, event_id: eventId(), page: location.pathname, utms: UTM, audit_data: audit };
           fetch(ZAP_HOOK_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) }).catch(function(){});
         } catch (e) { console.warn("[" + TAG + "] hook failed:", e); }
@@ -687,6 +689,7 @@
         const t = ev.target; if (!t || !t.getAttribute) return;
         const ck = t.getAttribute("data-contact");
         if (ck) { state.contact[ck] = t.value; t.classList.remove("bad"); return; }
+        if (t.getAttribute("data-sms")) { state.contact.sms = !!t.checked; return; }
         if (t.getAttribute("data-exact") === "money") t.value = commas(t.value);
       });
       host.addEventListener("keydown", function(ev){
