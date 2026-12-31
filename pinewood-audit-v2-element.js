@@ -23,7 +23,7 @@
   const TAG = "pinewood-audit-v2";
   const SITE = "https://www.pinewoodbusinesscapital.com";
   const WIX_FUNCTION_URL = SITE + "/_functions/calculatorLead";
-  const ZAP_HOOK_URL = "https://hooks.zapier.com/hooks/catch/16237257/4dse7z8/";
+  const LEAD_URL = SITE + "/_functions/siteLead"; // backend relay: the Zapier address stays out of public code
   const CALENDLY_URL = "https://calendly.com/admin-pinewoodbusinesscapital";
   const APPLY_URL = SITE + "/new-app";
   /* Live address of the Offer Check page. Empty hides the "Already have an offer?" door on the live site. */
@@ -605,7 +605,10 @@
               audit_track: state.track, audit_option: scenario, audit_amount: Math.round(p.amount || 0), audit_headline: p.headline.v, audit_ceiling: Math.round(p.ceiling || 0), audit_verdict: p.verdict.kind, audit_structure: p.fit },
             first_name: parts[0] || "", last_name: parts.slice(1).join(" "), email: c.email.trim(), phone: c.phone.trim(), sms_consent: c.sms ? "Yes" : "No", company: c.business.trim(),
             scenario: scenario, event_id: eventId(), page: location.pathname, utms: UTM, audit_data: audit };
-          fetch(ZAP_HOOK_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) }).catch(function(){});
+          const opts = { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) };
+          if (opts.body.length < 60000) opts.keepalive = true;
+          const go = function(){ return fetch(LEAD_URL, opts); };
+          go().then(function(r){ if (r.status === 502) return go(); }).catch(function(){});
         } catch (e) { console.warn("[" + TAG + "] hook failed:", e); }
         /* 3. Meta Lead event, same gate as the calculator */
         try {

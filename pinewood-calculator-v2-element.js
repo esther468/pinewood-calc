@@ -700,6 +700,15 @@
         })
         .catch(function(){ if (timer) clearTimeout(timer); window.__pwPhoneOkFor = raw; pwPhoneMsg(""); return true; });
     }
+    // Leads go through the site's own backend (Wix http-functions.js, siteLead),
+    // so the Zapier address is never in public code. One retry, only when the
+    // backend says the lead was not delivered (502), so nothing is sent twice.
+    function pwSendLead(payload){
+      var opts = { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) };
+      if (opts.body.length < 60000) opts.keepalive = true; // survives the thank-you redirect
+      var go = function(){ return fetch("https://www.pinewoodbusinesscapital.com/_functions/siteLead", opts); };
+      return go().then(function(r){ if (r.status === 502) return go(); }).catch(function(){});
+    }
     function pwHook(leadType){
       try {
         var g = function(id){ var e = document.getElementById(id); return e ? String(e.value || "").trim() : ""; };
@@ -727,12 +736,7 @@
           page: location.pathname,
           utms: __utms || {}
         };
-        fetch("https://hooks.zapier.com/hooks/catch/16237257/4dse7z8/", {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "text/plain" },
-          body: JSON.stringify(payload)
-        }).catch(function(){});
+        pwSendLead(payload);
       } catch (_) {}
     }
     function pwIsMeta(){
